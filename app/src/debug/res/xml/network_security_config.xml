@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Solo para compilaciones de depuración: permite HTTP sin cifrar hacia cualquier dirección
+         (localhost con adb reverse, o la IP del PC en la red local).
+         En las compilaciones release se usa el archivo de src/main, que es más restrictivo. -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
