@@ -1,1 +1,3 @@
 /build
+# Salidas de la compilación release (APK, metadatos y perfiles de referencia)
+/release
